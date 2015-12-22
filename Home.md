@@ -3,7 +3,7 @@ A Java implementation of Terry Pratchett's Discworld chesslike game, Thud!
 
 ## The game
 [Thud](https://en.wikipedia.org/wiki/Games_of_the_Discworld#Thud) is a game mentioned in Terry Pratchett's 34th Discworld novel, *Thud!*.
-Trevor Truran created the rules of 
+Trevor Truran created the complete rules of the game.
 
 ## Prerequisites
 The application is packaged as a multiplatform jar (Java ARchive). You'll find some instructions on how to lauch the jar [here](http://docs.oracle.com/javase/tutorial/deployment/jar/run.html).
